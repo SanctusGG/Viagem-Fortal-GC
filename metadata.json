@@ -1,0 +1,5 @@
+{
+  "name": "Viagem Fortaleza",
+  "description": "Rastreador de preços de passagens para Fortaleza com Gemini AI.",
+  "requestFramePermissions": []
+}
